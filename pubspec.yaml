@@ -7,17 +7,36 @@ environment:
   sdk: ^3.14.4
 
 dependencies:
+  sentry_flutter: ^10.10.0
   flutter:
     sdk: flutter
   image_picker: ^1.2.4
   material_ui: ^1.1.0
+  flutter_secure_dotenv: ^2.0.0
   supabase_flutter: ^2.18.6
   uuid: ^4.7.0
+  sentry: ^10.10.0
+  crypto: ^3.0.8
 
 dev_dependencies:
+  sentry_dart_plugin: ^3.9.0
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
+  build_runner: ^2.4.14
+  flutter_secure_dotenv_generator: ^2.0.0
 
 flutter:
   uses-material-design: true
+
+sentry:
+  upload_debug_symbols: true
+  upload_source_maps: true
+  # Written by `flutter build --obfuscate` with
+  # --extra-gen-snapshot-options=--save-obfuscation-map=build/app/obfuscation.map.json
+  dart_symbol_map_path: build/app/obfuscation.map.json
+  # Keeps the upload from failing when the previous release's commit is not
+  # in the local git history, such as in a shallow CI clone.
+  ignore_missing: true
+  project: flutter
+  org: note-app

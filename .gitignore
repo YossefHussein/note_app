@@ -30,6 +30,11 @@ migrate_working_dir/
 .flutter-plugins-dependencies
 .pub-cache/
 .pub/
+.env
+/encryption_key.json
+/lib/env.dart
+/lib/env.g.dart
+/lib/env.example.g.dart
 /build/
 /coverage/
 
@@ -46,3 +51,5 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+sentry.properties
